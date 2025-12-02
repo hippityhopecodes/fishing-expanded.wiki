@@ -1,0 +1,1 @@
+Requirements for the fishing expanded mod
